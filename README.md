@@ -52,6 +52,19 @@ Window:AddToggle({
 })
 ```
 
+### Makes a DropDown Menu
+```lua
+Window:AddDropdown({
+    Name = "Mode",
+    Description = "A DropDown",
+    Values = { "Easy", "Normal", "Hard" },
+    StartValue = "Normal",
+    Callback = function(c)
+        print("Mode:", c)
+    end,
+})
+```
+
 ### Makes a TextBox
 ```lua
 Window:AddTextBox({
@@ -62,19 +75,6 @@ Window:AddTextBox({
         if enterPressed then
             print("Label set to:", t)
         end
-    end,
-})
-```
-
-### Makes a DropDown Menu
-```lua
-Window:AddDropdown({
-    Name = "Mode",
-    Description = "A DropDown",
-    Values = { "Easy", "Normal", "Hard" },
-    StartValue = "Normal",
-    Callback = function(c)
-        print("Mode:", c)
     end,
 })
 ```
