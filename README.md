@@ -26,7 +26,7 @@ local Stuff = Window:AddFolder("Stuff")
 Window:AddCategory("Category")
 ```
 
-### Makes a Divide
+### Makes a Divider
 ```lua
 Window:AddDivider()
 ```
