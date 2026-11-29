@@ -89,12 +89,12 @@ Window:AddSlider({
 })
 ```
 
-### Refresh all activitys like Bottons, Toggle, Sliders, Textboxes, Dropdown Menus, and Categories.
+### Refresh all elements like Bottons, Toggle, Sliders, Textboxes, Dropdown Menus, and Categories.
 ```lua
 Window:Refresh("", "")
 ```
 
-### DO NOT COPY
+### EXAMPLES OF REFRESH
 ```lua
 -- Toggle
 Window:Refresh("Enable Feature")          -- redraw it
