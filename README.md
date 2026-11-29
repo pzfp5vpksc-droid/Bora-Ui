@@ -57,10 +57,11 @@ Window:AddToggle({
 Window:AddDropdown({
     Name = "Mode",
     Description = "A DropDown",
+    MultiSelect = true,
     Values = { "Easy", "Normal", "Hard" },
-    StartValue = "Normal",
+    StartValue = { "Normal" },
     Callback = function(c)
-        print("Mode:", c)
+        print("Mode:", table.concat(c, ", "))
     end,
 })
 ```
