@@ -1,6 +1,10 @@
 # B0RA M3NU
 ###### The most sexiest menu around
 
+###Loads the main sorce
+```lua
+local library = loadstring(game:HttpGet("https://pastebin.com/raw/SHJby4rK"))() 
+```
 
 ### Makes the Menu
 ```lua
