@@ -54,7 +54,15 @@ Window:AddToggle({
 
 ### Makes a TextBox
 ```lua
-
+Extras:AddTextBox({
+	Name = "Label",
+	Inboxname = "Type a name...",
+	Callback = function(t, enterPressed)
+		if enterPressed then
+			print("Label set to:", t)
+		end
+	end,
+})
 ```
 
 ### Makes a DropDown Menu
