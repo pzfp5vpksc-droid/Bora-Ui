@@ -18,7 +18,10 @@ local Window = library:CreateWindow({
 
 ### Makes a Folder for more organized stuff (OPTIONAL)
 ```lua
-local Stuff = Window:AddFolder("Stuff")
+local Stuff = Window:AddFolder({
+	Name = "Stuff",
+	Description = "A Folder",
+})
 ```
 
 ### Makes a Category/Basically a named divider
@@ -35,6 +38,7 @@ Window:AddDivider()
 ```lua
 Window:AddButton({
 	Name = "Reset Settings",
+    Description = "A Bottton",
 	Callback = function()
 		print("Settings reset")
 	end,
@@ -45,6 +49,7 @@ Window:AddButton({
 ```lua
 Window:AddToggle({
 	Name = "Enable Feature",
+    Description = "A Toggle",
 	["Start On"] = false,
 	Callback = function(v)
 		print("Feature enabled:", v)
@@ -56,6 +61,7 @@ Window:AddToggle({
 ```lua
 Window:AddTextBox({
 	Name = "Label",
+    Description = "A TextBox",
 	Inboxname = "Type a name...",
 	Callback = function(t, enterPressed)
 		if enterPressed then
@@ -69,6 +75,7 @@ Window:AddTextBox({
 ```lua
 Window:AddDropdown({
 	Name = "Mode",
+    Description = "A DropDown",
 	Values = { "Easy", "Normal", "Hard" },
 	StartValue = "Normal",
 	Callback = function(c)
@@ -81,6 +88,7 @@ Window:AddDropdown({
 ```lua
 Window:AddSlider({
 	Name = "Intensity",
+    Description = "A Slider",
 	Values = { 0, 100 },
 	StartingValue = 50,
 	Callback = function(sv)
