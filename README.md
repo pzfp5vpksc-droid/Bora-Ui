@@ -94,7 +94,7 @@ Options:AddSlider({
 Window:Refresh("", "")
 ```
 
- -- Toggle
+** -- Toggle
 Window:Refresh("Enable Feature")          -- redraw it
 Window:Refresh("Enable Feature", false)   -- turn it off
 
@@ -117,4 +117,4 @@ Window:Refresh("Mode", { "Easy", "Normal", "Hard", "Insane" }, "Insane")  -- new
 Window:Refresh("General", "Main Settings")   -- rename the heading
 
 -- Everything at once
-Window:Refresh()
+Window:Refresh() **
