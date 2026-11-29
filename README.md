@@ -45,7 +45,7 @@ Window:AddButton({
 ```lua
 Window:AddToggle({
 	Name = "Enable Feature",
-	["On/Off"] = true,
+	["Start On"] = false,
 	Callback = function(v)
 		print("Feature enabled:", v)
 	end,
