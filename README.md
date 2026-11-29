@@ -15,3 +15,98 @@ local Window = library:CreateWindow({
 	StartOpen = false,
 })
 ```
+
+### Makes a Folder for more organized stuff (OPTIONAL)
+```lua
+local Stuff = Window:AddFolder("Stuff")
+```
+
+### Makes a Category/Basically a named divider
+```lua
+Window:AddCategory("Category")
+```
+
+### Makes a Divider
+```lua
+Window:AddDivider()
+```
+
+### Makes a Button
+```lua
+Window:AddButton({
+	Name = "Reset Settings",
+	Callback = function()
+		print("Settings reset")
+	end,
+})
+```
+
+### Makes a Toggle
+```lua
+Window:AddToggle({
+	Name = "Enable Feature",
+	["On/Off"] = true,
+	Callback = function(v)
+		print("Feature enabled:", v)
+	end,
+})
+```
+
+### Makes a TextBox
+```lua
+
+```
+
+### Makes a DropDown Menu
+```lua
+Options:AddDropdown({
+	Name = "Mode",
+	Values = { "Easy", "Normal", "Hard" },
+	StartValue = "Normal",
+	Callback = function(c)
+		print("Mode:", c)
+	end,
+})
+```
+
+### Makes a Slider
+```lua
+Options:AddSlider({
+	Name = "Intensity",
+	Values = { 0, 100 },
+	StartingValue = 50,
+	Callback = function(sv)
+		print("Intensity:", sv)
+	end,
+})
+```
+
+### Refresh all activitys like Bottons, Toggle, Sliders, Textboxes, Dropdown Menus, and Categories.
+```lua
+Window:Refresh("", "")
+```
+###
+-- Toggle
+Window:Refresh("Enable Feature")          -- redraw it
+Window:Refresh("Enable Feature", false)   -- turn it off
+
+-- Button
+Window:Refresh("Reset Settings", "Reset All")   -- rename it
+
+-- Text box
+Window:Refresh("Label")                   -- clear it
+Window:Refresh("Label", "Hello")          -- fill it with "Hello"
+
+-- Slider
+Window:Refresh("Intensity")                -- redraw it
+Window:Refresh("Intensity", 0, 200, 150)   -- range 0-200, jump to 150
+
+-- Dropdown
+Window:Refresh("Mode", { "Easy", "Normal", "Hard", "Insane" })        -- new list
+Window:Refresh("Mode", { "Easy", "Normal", "Hard", "Insane" }, "Insane")  -- new list, pick Insane
+
+-- Category
+Window:Refresh("General", "Main Settings")   -- rename the heading
+
+-- Everything at once
+Window:Refresh()
