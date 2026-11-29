@@ -33,7 +33,7 @@ Window:AddDivider()
 ```lua
 Window:AddButton({
     Name = "Reset Settings",
-    Description = "A Bottton",
+    Description = "A Button",
     Callback = function()
         print("Settings reset")
     end,
