@@ -26,7 +26,7 @@ local Stuff = Window:AddFolder("Stuff")
 Window:AddCategory("Category")
 ```
 
-### Makes a Divider
+### Makes a Divide
 ```lua
 Window:AddDivider()
 ```
@@ -54,7 +54,7 @@ Window:AddToggle({
 
 ### Makes a TextBox
 ```lua
-Extras:AddTextBox({
+Window:AddTextBox({
 	Name = "Label",
 	Inboxname = "Type a name...",
 	Callback = function(t, enterPressed)
@@ -67,7 +67,7 @@ Extras:AddTextBox({
 
 ### Makes a DropDown Menu
 ```lua
-Options:AddDropdown({
+Window:AddDropdown({
 	Name = "Mode",
 	Values = { "Easy", "Normal", "Hard" },
 	StartValue = "Normal",
@@ -79,7 +79,7 @@ Options:AddDropdown({
 
 ### Makes a Slider
 ```lua
-Options:AddSlider({
+Window:AddSlider({
 	Name = "Intensity",
 	Values = { 0, 100 },
 	StartingValue = 50,
@@ -95,7 +95,8 @@ Window:Refresh("", "")
 ```
 
 -- Toggle
-Window:Refresh("Enable Feature")          -- redraw it
+Window:Refresh("Enable Feature")
+-- redraw it
 Window:Refresh("Enable Feature", false)   -- turn it off
 
 -- Button
