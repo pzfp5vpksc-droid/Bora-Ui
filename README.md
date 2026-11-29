@@ -94,7 +94,7 @@ Options:AddSlider({
 Window:Refresh("", "")
 ```
 
-** -- Toggle
+-- Toggle
 Window:Refresh("Enable Feature")          -- redraw it
 Window:Refresh("Enable Feature", false)   -- turn it off
 
