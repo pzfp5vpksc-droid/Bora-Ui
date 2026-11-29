@@ -94,28 +94,11 @@ Window:AddSlider({
 Window:Refresh("", "")
 ```
 
--- Toggle
-Window:Refresh("Enable Feature")
--- redraw it
-Window:Refresh("Enable Feature", false)   -- turn it off
-
--- Button
-Window:Refresh("Reset Settings", "Reset All")   -- rename it
-
--- Text box
-Window:Refresh("Label")                   -- clear it
-Window:Refresh("Label", "Hello")          -- fill it with "Hello"
-
--- Slider
-Window:Refresh("Intensity")                -- redraw it
-Window:Refresh("Intensity", 0, 200, 150)   -- range 0-200, jump to 150
-
--- Dropdown
-Window:Refresh("Mode", { "Easy", "Normal", "Hard", "Insane" })        -- new list
-Window:Refresh("Mode", { "Easy", "Normal", "Hard", "Insane" }, "Insane")  -- new list, pick Insane
-
--- Category
-Window:Refresh("General", "Main Settings")   -- rename the heading
-
--- Everything at once
-Window:Refresh() **
+-- Refresh a control by its Name
+Window:Refresh("Enable Feature", false)                  -- toggle: set off
+Window:Refresh("Reset Settings", "Reset All")            -- button: rename
+Window:Refresh("Label", "Hello")                         -- text box: set text
+Window:Refresh("Intensity", 0, 200, 150)                 -- slider: min, max, value
+Window:Refresh("Mode", { "Easy", "Hard" }, "Hard")       -- dropdown: new list, pick one
+Window:Refresh("General", "Main Settings")               -- category: rename
+Window:Refresh()                                         -- refresh everything
