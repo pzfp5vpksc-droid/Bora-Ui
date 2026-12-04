@@ -6,7 +6,7 @@
 local library = loadstring(game:HttpGet("https://pastebin.com/raw/SHJby4rK"))() 
 ```
 
-### Makes the Menu
+### Creating the Menu
 ```lua
 local Window = library:CreateWindow({
     Name = "B0RA",
@@ -15,7 +15,7 @@ local Window = library:CreateWindow({
 })
 ```
 
-### Makes a Folder for more organized stuff (OPTIONAL)
+### Creating a Folder for more organized stuff (OPTIONAL)
 ```lua
 local Stuff = Window:AddFolder({
     Name = "Stuff",
@@ -23,17 +23,17 @@ local Stuff = Window:AddFolder({
 })
 ```
 
-### Makes a Category/Basically a named divider
+### Creating a Category/Basically a named divider
 ```lua
 Window:AddCategory("Category")
 ```
 
-### Makes a Divider
+### Creating a Divider
 ```lua
 Window:AddDivider()
 ```
 
-### Makes a Button
+### Creating a Button
 ```lua
 Window:AddButton({
     Name = "Reset Settings",
@@ -44,7 +44,7 @@ Window:AddButton({
 })
 ```
 
-### Makes a Toggle
+### Creating a Toggle
 ```lua
 Window:AddToggle({
     Name = "Enable Feature",
@@ -56,7 +56,7 @@ Window:AddToggle({
 })
 ```
 
-### Makes a DropDown Menu
+### Creating a DropDown Menu
 ```lua
 Window:AddDropdown({
     Name = "Mode",
@@ -70,7 +70,7 @@ Window:AddDropdown({
 })
 ```
 
-### Makes a TextBox
+### Creating a TextBox
 ```lua
 Window:AddTextBox({
     Name = "Label",
@@ -84,7 +84,7 @@ Window:AddTextBox({
 })
 ```
 
-### Makes a Slider
+### Creating a Slider
 ```lua
 Window:AddSlider({
     Name = "Intensity",
